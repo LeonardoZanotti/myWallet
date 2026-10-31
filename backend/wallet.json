@@ -2,36 +2,36 @@
     "assets": [
         {
             "ticker": "IVV",
-            "quantity": 1.65321,
-            "average_price": 747.41187508,
+            "quantity": 1.83665,
+            "average_price": 748.98575722,
             "weight": 30,
             "tag": "US ETFs"
         },
         {
             "ticker": "VT",
-            "quantity": 10.68139,
-            "average_price": 156.42522014,
+            "quantity": 11.96304001,
+            "average_price": 156.38502117,
             "weight": 40,
             "tag": "US ETFs"
         },
         {
             "ticker": "QQQ",
-            "quantity": 1.14993,
-            "average_price": 714.20906542,
+            "quantity": 1.32272,
+            "average_price": 711.63181142,
             "weight": 20,
             "tag": "US ETFs"
         },
         {
             "ticker": "IBIT",
-            "quantity": 9.40347,
-            "average_price": 39.47783388,
+            "quantity": 10.31037,
+            "average_price": 39.82986436,
             "weight": 10,
             "tag": "US ETFs"
         },
         {
             "ticker": "AUVP11",
-            "quantity": 47.0,
-            "average_price": 128.17574468,
+            "quantity": 64.0,
+            "average_price": 126.86203125,
             "weight": 38,
             "tag": "BR ETFs"
         },
@@ -51,43 +51,43 @@
         },
         {
             "ticker": "KNRI11",
-            "quantity": 3.0,
-            "average_price": 155.94666667,
+            "quantity": 4.0,
+            "average_price": 154.3725,
             "weight": 10,
             "tag": "FII"
         },
         {
             "ticker": "HGLG11",
-            "quantity": 4.0,
-            "average_price": 151.6275,
+            "quantity": 5.0,
+            "average_price": 151.112,
             "weight": 10,
             "tag": "FII"
         },
         {
             "ticker": "XPML11",
-            "quantity": 7.0,
-            "average_price": 105.51714286,
+            "quantity": 8.0,
+            "average_price": 104.5175,
             "weight": 10,
             "tag": "FII"
         },
         {
             "ticker": "VISC11",
-            "quantity": 5.0,
-            "average_price": 105.928,
+            "quantity": 6.0,
+            "average_price": 104.745,
             "weight": 10,
             "tag": "FII"
         },
         {
             "ticker": "KNCR11",
-            "quantity": 5.0,
-            "average_price": 106.852,
+            "quantity": 6.0,
+            "average_price": 106.46333333,
             "weight": 10,
             "tag": "FII"
         },
         {
             "ticker": "BTLG11",
-            "quantity": 5.0,
-            "average_price": 101.814,
+            "quantity": 6.0,
+            "average_price": 101.11,
             "weight": 10,
             "tag": "FII"
         },
@@ -107,15 +107,15 @@
         },
         {
             "ticker": "PVBI11",
-            "quantity": 9.0,
-            "average_price": 70.17222222,
+            "quantity": 10.0,
+            "average_price": 69.168,
             "weight": 10,
             "tag": "FII"
         },
         {
             "ticker": "KNSC11",
-            "quantity": 53.0,
-            "average_price": 9.08849057,
+            "quantity": 58.0,
+            "average_price": 9.05413793,
             "weight": 10,
             "tag": "FII"
         }
@@ -1521,6 +1521,153 @@
             "amount": 832.2,
             "id": "afb6c586-60a6-45f3-9d1f-d2e6deccf393",
             "currency": "BRL"
+        },
+        {
+            "ticker": "IBIT",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 43.48,
+            "quantity": 0.9069,
+            "amount": 39.432012,
+            "currency": "USD",
+            "tag": "US ETFs",
+            "historical_fx": 5.384799957275391,
+            "id": "afc0c8c8-5371-42aa-89ec-4c49bae9bdda"
+        },
+        {
+            "ticker": "QQQ",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 694.48,
+            "quantity": 0.17278999971201475,
+            "amount": 119.999199,
+            "currency": "USD",
+            "tag": "US ETFs",
+            "historical_fx": 5.384799957275391,
+            "id": "544b1289-3b71-4616-965f-81bb35103b25"
+        },
+        {
+            "ticker": "IVV",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 763.17,
+            "quantity": 0.1834400002620648,
+            "amount": 139.995905,
+            "currency": "USD",
+            "tag": "US ETFs",
+            "historical_fx": 5.384799957275391,
+            "id": "c450e96f-561c-4c55-85e9-af6a4aaf8d11"
+        },
+        {
+            "ticker": "VT",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 156.05,
+            "quantity": 1.2816500032041012,
+            "amount": 200.001483,
+            "currency": "USD",
+            "tag": "US ETFs",
+            "historical_fx": 5.384799957275391,
+            "id": "f1a9a17b-939e-47c5-9d70-3be17a5e87c5"
+        },
+        {
+            "ticker": "AUVP11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 123.23,
+            "quantity": 17.0,
+            "amount": 2094.91,
+            "currency": "BRL",
+            "tag": "BR ETFs",
+            "id": "5111fd6f-e3bf-421c-819e-db14bb4a11d9"
+        },
+        {
+            "ticker": "VISC11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 98.83,
+            "quantity": 1.0,
+            "amount": 98.83,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "c84b2c95-6858-424c-8083-39840dd15252"
+        },
+        {
+            "ticker": "HGLG11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 149.05,
+            "quantity": 1.0,
+            "amount": 149.05,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "29f77d66-4c4f-4d4c-8930-eea92004abfb"
+        },
+        {
+            "ticker": "BTLG11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 97.59,
+            "quantity": 1.0,
+            "amount": 97.59,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "b26effc6-4cfd-4348-8524-706f15d3c91c"
+        },
+        {
+            "ticker": "KNSC11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 8.69,
+            "quantity": 5.0,
+            "amount": 43.45,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "fa50a156-962a-4c1d-b766-de614e52504c"
+        },
+        {
+            "ticker": "KNCR11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 104.52,
+            "quantity": 1.0,
+            "amount": 104.52,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "68ef9866-fc5e-495b-a4af-d16f560c391f"
+        },
+        {
+            "ticker": "XPML11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 97.52,
+            "quantity": 1.0,
+            "amount": 97.52,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "ad563780-b764-4e33-a32a-2fdff5e2b041"
+        },
+        {
+            "ticker": "KNRI11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 149.65,
+            "quantity": 1.0,
+            "amount": 149.65,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "31ba86af-e75b-44e0-b9ab-afc8378412d6"
+        },
+        {
+            "ticker": "PVBI11",
+            "date": "2026-10-30",
+            "type": "BUY",
+            "price": 60.13,
+            "quantity": 1.0,
+            "amount": 60.13,
+            "currency": "BRL",
+            "tag": "FII",
+            "id": "af3611b5-f6eb-4a80-85ab-b9b3ed1d4200"
         }
     ]
 }
